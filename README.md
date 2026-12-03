@@ -12,7 +12,7 @@
 A Web3 competitive coding platform that validates algorithmic uniqueness using Google Gemini AI and mints verified proof-of-completion NFT badges on-chain. Awarded **3rd Place out of 200+ competing engineering teams** at HackIndia Regionals.
 
 * **Live App:** **[https://chain-code.vercel.app](https://chain-code.vercel.app)**
-* **Portfolio Showcase:** **[https://shivammahajan.com/projects/](https://shivammahajan.com/projects/)**
+**Case study:** [Chaincode submission and minting case study](https://shivammahajan.com/projects/chaincode/)
 
 ---
 
